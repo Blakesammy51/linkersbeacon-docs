@@ -17,7 +17,6 @@ Creators who want to list a collection apply through the application form linked
 
 | Benefit            | Detail                                                  |
 | ------------------ | ------------------------------------------------------- |
-| Lower game fee     | 2% on winning games instead of 4%                       |
 | Beacon XP          | 100 XP per NFT every 8 hours through Harvest            |
 | Early access       | New games and features before public release            |
 | Reward eligibility | Future reward distributions and campaigns               |

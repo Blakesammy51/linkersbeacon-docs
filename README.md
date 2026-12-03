@@ -4,8 +4,6 @@ description: Product and feature overview of the LinkersBeacon decentralized app
 
 # LinkersBeacon dApp
 
-**Feature documentation, prepared for the InterLink team.**
-
 LinkersBeacon runs its games, rewards and staking through smart contracts on InterLink Chain. This documentation covers the ten modules of the dApp: what each one does, how a user moves through it, and the rules and figures that apply.
 
 ## Platform map

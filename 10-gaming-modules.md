@@ -11,7 +11,7 @@ All games use $ITL (tITL on the testnet), run through smart contracts on InterLi
 | Limbo     | Chooses a target multiplier before playing     | Coming soon |
 
 {% hint style="info" %}
-**Fees.** The protocol takes 4% of winning outcomes. Holders of an eligible LinkersBeacon NFT pay 2%. Every game also earns Beacon Points, win or loss.
+**Fees.** The protocol takes 4% of winning outcomes. Every game also earns Beacon Points, win or loss.
 {% endhint %}
 
 ## How a game round works (Dice and Coin Flip)
