@@ -18,5 +18,5 @@ The user returns to the Beacon Harvest page after each cycle and claims the avai
 | 10        | 1,000          |
 
 {% hint style="info" %}
-What Beacon XP can be used for has not been announced. It may relate to future rewards, campaigns and access.
+Beacon XP can be converted into the Beacon token in the future.
 {% endhint %}
