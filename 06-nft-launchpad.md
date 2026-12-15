@@ -15,10 +15,10 @@ Creators who want to list a collection apply through the application form linked
 
 ## What a LinkersBeacon NFT gives the holder
 
-| Benefit            | Detail                                                  |
-| ------------------ | ------------------------------------------------------- |
-| Beacon XP          | 100 XP per NFT every 8 hours through Harvest            |
-| Early access       | New games and features before public release            |
-| Reward eligibility | Future reward distributions and campaigns               |
+| Benefit            | Detail                                                      |
+| ------------------ | ----------------------------------------------------------- |
+| Beacon XP          | 100 XP per NFT every 8 hours through Harvest                |
+| Early access       | New games and features before public release                |
+| Reward eligibility | Future reward distributions and campaigns                   |
 | Community access   | Private Discord channels and contact with core contributors |
-| Staking            | Eligible NFTs can be staked for yield                   |
+| Staking            | Planned — NFT staking is not yet available on-chain         |

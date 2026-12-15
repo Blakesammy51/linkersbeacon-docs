@@ -1,6 +1,6 @@
 # Beacon XP and Harvest
 
-Each supported NFT generates **100 Beacon XP every 8 hours**. No staking or locking is required.
+Each supported NFT generates **100 Beacon XP every 8 hours**. No staking or locking is required. Beacon XP and Harvest are tracked off-chain by the dApp, not on the smart contracts.
 
 The user returns to the Beacon Harvest page after each cycle and claims the available XP manually. Holding more NFTs earns proportionally more.
 
