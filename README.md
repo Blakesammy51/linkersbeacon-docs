@@ -8,7 +8,7 @@ LinkersBeacon runs its games, rewards and staking through smart contracts on Int
 
 ## Platform map
 
-<figure><img src=".gitbook/assets/platform-map.png" alt="Map of the ten LinkersBeacon modules"><figcaption><p>The ten modules of the dApp.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/platform-map (1).png" alt="Map of the ten LinkersBeacon modules"><figcaption><p>The ten modules of the dApp.</p></figcaption></figure>
 
 ## Modules
 
